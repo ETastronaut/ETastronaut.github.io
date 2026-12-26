@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Evandros Theodosiou</title>
+<meta name="claude:search" content="Personal portfolio website of a mechanical and reliability engineer who works in nuclear power and space exploration. Visitors read about his nuclear career, analogue astronaut missions, research papers, outreach, memberships and media, and find contact details. Laid out like a space organisation's site, with a dark hero, mission timeline, captioned photographs and news cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* IDEA a small space organisation's website, but the organisation is one engineer
+   COLOUR white ground, warm near black ink, one ultramarine; hero, mission and contact bands are night (#0d0e18) in both themes */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121318);--ink:light-dark(#14110f,#ecebe8);--soft:light-dark(#5d5a56,#a6a4a0);--rule:light-dark(#e6e4e0,#2a2b31);--tint:light-dark(#f3f3f6,#1b1c23);--blue:light-dark(#1d2bd8,#8f9bff);--night:#0d0e18;--nightsoft:#aeb1c4}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:600;margin:0;line-height:1.1;text-wrap:balance}
+p{margin:0 0 1em}p:last-child{margin-bottom:0}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+img{display:block;max-width:100%}
+.in{max-width:1180px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px))}
+section{padding-block:72px}
+.kicker{color:var(--soft);font-size:15px;margin-bottom:10px}
+section h2{font-size:clamp(1.9rem,3.6vw,2.6rem);max-width:20em}
+.lede{font-size:1.1rem;max-width:42em;margin-top:16px;color:var(--soft)}
+figure{margin:0}
+.ph{position:relative;background:var(--tint);overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph.empty{display:flex;align-items:flex-end;border:1px dashed color-mix(in srgb,var(--soft) 40%,transparent)}
+.ph.empty span{font-size:13.5px;color:var(--soft);padding:14px 16px;line-height:1.45}
+figcaption,.cap{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5}
+.tint{background:var(--tint)}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.gal.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal .ph{aspect-ratio:1/1}
+.gal.tall .ph{aspect-ratio:4/5}
+@media(max-width:860px){.gal.g4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gal{grid-template-columns:minmax(0,1fr)}.gal.g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:9;background:var(--night);color:#fff;border-bottom:1px solid #22243a}
+.top .in{display:flex;align-items:center;justify-content:space-between;gap:8px 24px;flex-wrap:wrap;padding-block:12px}
+.top b{font:600 18px "Source Serif 4",Georgia,serif;white-space:nowrap}
+.top nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+.top nav a{color:var(--nightsoft);text-decoration:none;font-size:15px;padding-block:6px}
+.top nav a:hover{color:#fff}
+.strip{background:var(--blue);color:#fff;font-size:15px}
+.strip .in{padding-block:9px;display:flex;gap:6px 16px;flex-wrap:wrap;justify-content:center;text-align:center}
+.strip a{color:#fff;font-weight:500}
+@media(max-width:1080px){.top b{display:none}}
+@media(max-width:640px){.top nav{gap:2px 14px}.top nav a{font-size:14px}}
+</style>
+<header class="top"><div class="in">
+  <b>Evandros Theodosiou</b>
+  <nav aria-label="Sections">
+    <a href="#nuclear">Nuclear</a>
+    <a href="#space">Space</a>
+    <a href="#engineering">Engineering</a>
+    <a href="#outreach">Outreach</a>
+    <a href="#memberships">Memberships</a>
+    <a href="#awards">Awards</a>
+    <a href="#media">Media</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+<div class="strip"><div class="in">I am looking for roles in continental Europe that bring nuclear and space engineering together. <a href="#contact">Get in touch</a></div></div>
+
+<style>
+.hero{background:var(--night);color:#fff;padding-block:64px 0}
+.hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:48px;align-items:center}
+.hero .kicker{color:var(--nightsoft)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.2rem);line-height:1.02}
+.hero .intro{font-size:1.16rem;color:#d9dbe6;max-width:32em;margin-top:20px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;font:500 15.5px Inter,sans-serif;text-decoration:none;border:1px solid #fff;color:var(--night);background:#fff}
+.btn.ghost{background:transparent;color:#fff;border-color:#5a5e7a}
+.btn:hover{opacity:.9}
+.hero .ph{aspect-ratio:4/3;background:#171a2b}
+.hero figcaption{color:var(--nightsoft)}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #262a42;margin:48px 0 0;padding:0}
+.facts div{padding:20px 20px 24px 0}
+.facts dt{font-size:13.5px;color:var(--nightsoft)}
+.facts dd{margin:4px 0 0;font-size:15.5px;color:#fff;line-height:1.4}
+@media(max-width:860px){.hero .grid{grid-template-columns:minmax(0,1fr);gap:32px}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<div class="hero"><div class="in">
+  <div class="grid">
+    <div>
+      <div class="kicker">Mechanical and Reliability Engineer, analogue astronaut, podcast host</div>
+      <h1>Evandros Theodosiou</h1>
+      <p class="intro">I keep nuclear power stations running safely in the UK, and outside work I research how people can live and work in space. I have trained and served on analogue astronaut missions in Poland, Switzerland, Scotland and beyond, and I spend a lot of my time bringing other people into that world.</p>
+      <div class="btns">
+        <a class="btn" href="#nuclear">My nuclear work</a>
+        <a class="btn ghost" href="#space">My space work</a>
+        <a class="btn ghost" href="Evandros_Theodosiou_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+    <figure>
+      <div class="ph"><img src="img/aatc-portrait.jpg" alt="Evandros in a blue flight suit with mission and Cyprus patches, in front of a large map of the Moon"></div>
+      <figcaption>At the Analog Astronaut Training Center in Poland, June 2022.</figcaption>
+    </figure>
+  </div>
+  <dl class="facts">
+    <div><dt>Day job</dt><dd>Amentum UK, embedded in EDF Energy's AGR fleet and Hinkley Point C</dd></div>
+    <div><dt>Space</dt><dd>Analogue astronaut, Asclepios Project Leader, five papers</dd></div>
+    <div><dt>Community</dt><dd>SGAC National Point of Contact for Cyprus, IMechE STEM Ambassador</dd></div>
+    <div><dt>Languages</dt><dd>Greek (native), English (C2), Spanish (A2), French (A2)</dd></div>
+  </dl>
+</div></div>
+
+<style>
+.areas{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:40px}
+.area{border-top:2px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.area h3{font-size:1.25rem}
+.area p{font-size:15px;color:var(--soft);margin:8px 0 14px;flex:1}
+.area a{font-size:15px;font-weight:500}
+@media(max-width:1000px){.areas{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}}
+@media(max-width:560px){.areas{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="what"><div class="in">
+  <div class="kicker">What I do</div>
+  <h2>Five things I bring to a team</h2>
+  <div class="areas" id="areas"></div>
+</div></section>
+
+<style>
+.onair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;margin-top:36px}
+.onair figure{border:1px solid var(--rule);display:flex;flex-direction:column}
+.onair .ph{aspect-ratio:16/10}
+.onair figcaption{margin:0;padding:20px 22px 24px;color:inherit}
+.onair h3{font-size:1.35rem;margin-bottom:6px}
+.onair p{font-size:15.5px;color:var(--soft)}
+.onair .links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:12px;font-weight:500;font-size:15px}
+@media(max-width:760px){.onair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="onair" style="padding-top:0"><div class="in">
+  <div class="kicker">Follow along</div>
+  <h2>What I am doing right now</h2>
+  <div class="onair">
+    <figure>
+      <div class="ph"><img src="img/school-talk.jpg" alt="Evandros presenting his analogue astronaut missions to students in a school hall" loading="lazy"></div>
+      <figcaption>
+        <h3>Rantevou sto Diastima, the podcast</h3>
+        <p>A Greek space education podcast I produce and host with the Greek New Space Society and ESERO Greece. For listeners aged 10 to 18, it brings leading Greek space experts to the microphone to talk about careers, missions and Greece's place in space.</p>
+        <div class="links"><a href="https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc">Listen on Spotify</a><a href="https://www.instagram.com/rantevou_sto_diastima/">@rantevou_sto_diastima</a></div>
+      </figcaption>
+    </figure>
+    <figure>
+      <div class="ph"><img src="img/zero-g-fun.jpg" alt="Evandros pretending to float inside a space station module mockup" loading="lazy" style="object-position:50% 45%"></div>
+      <figcaption>
+        <h3>@its_et_astronaut on Instagram</h3>
+        <p>Where I share the missions, conferences, talks and everyday life of an engineer working between nuclear and space, from analogue habitats to the European Space Generation Workshop.</p>
+        <div class="links"><a href="https://www.instagram.com/its_et_astronaut/">Follow on Instagram</a><a href="#news">Recent posts</a></div>
+      </figcaption>
+    </figure>
+  </div>
+</div></section>
+
+<style>
+.quote{background:var(--tint);padding-block:64px}
+.quote blockquote{margin:0;max-width:30em;font:500 clamp(1.5rem,3vw,2.1rem)/1.3 "Source Serif 4",Georgia,serif}
+.quote .cap{margin-top:16px;font-size:15px}
+</style>
+<div class="quote"><div class="in">
+  <blockquote>On a base on the Moon there is no one to call for spare parts. Everything I learn about keeping nuclear plant reliable is a lesson for the habitats we will build out there.</blockquote>
+  <div class="cap">Why I do both</div>
+</div></div>
+
+<style>
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.about .ph{aspect-ratio:3/4}
+.prose{font-size:1.05rem;max-width:38em}
+.prose h2{margin-bottom:22px}
+.with{margin-top:56px;border-top:1px solid var(--rule);padding-top:22px}
+.with .cap{margin:0 0 12px}
+.names{display:flex;flex-wrap:wrap;gap:10px 30px;font:600 1.05rem "Source Serif 4",Georgia,serif;color:var(--soft)}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr);gap:32px}.about .ph{aspect-ratio:4/5;max-width:440px}}
+</style>
+<section id="about"><div class="in">
+  <div class="about">
+    <figure>
+      <div class="ph"><img src="img/unoosa.jpg" alt="Evandros in a suit with a UN badge, in front of a wall of national flags"></div>
+      <figcaption>At the United Nations Office for Outer Space Affairs (UNOOSA) for the 2025 session of the COPUOS Scientific and Technical Subcommittee.</figcaption>
+    </figure>
+    <div class="prose">
+      <div class="kicker">About me</div>
+      <h2>An engineer from Cyprus with one foot in nuclear and one in space</h2>
+      <p>I joined Amentum UK in October 2023 and work inside EDF Energy's fleet of Advanced Gas cooled Reactors. My job is to understand how safety critical equipment fails, how likely that is, and what to do about it before it happens. I am now also Technical Engineering Lead on the nuclear island at Hinkley Point C.</p>
+      <p>My MSc at Imperial College London was a thermo economic study of Martian habitats, for which I wrote my own simulation software, and since then I have published on life support, regenerative water processing, mission architecture and nuclear safety on the Moon. I led the Asclepios analogue astronaut programme, trained as an analogue astronaut in Poland, Scotland and with the World’s Biggest Analog, and I represent Cyprus in the Space Generation Advisory Council.</p>
+      <p>I studied Mechanical Engineering at the University of Nottingham, graduating with First Class Honours, and I am working towards Chartered Engineer status with IMechE. I am a dual Cypriot and British national, and outside engineering I love scuba diving, hiking, traditional Cypriot dancing, football and clay shooting.</p>
+    </div>
+  </div>
+  <div class="with">
+    <div class="cap">Organisations I have worked with</div>
+    <div class="names" id="names"></div>
+  </div>
+</div></section>
+
+<style>
+.entries{margin-top:36px}
+.entry{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 40px;padding-block:28px;border-top:1px solid var(--rule)}
+.when{color:var(--soft);font-size:15px}
+.entry h3{font-size:1.3rem}
+.entry .org{color:var(--soft);margin:3px 0 12px}
+.entry p{max-width:46em}
+.entry h4{font:600 15px Inter,sans-serif;margin:20px 0 8px}
+.ticks{margin:0;padding-left:1.1em;max-width:46em}
+.ticks li{margin-bottom:6px}
+.split{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:start}
+.split .ph{aspect-ratio:4/3}
+.sub{margin-top:56px}
+.sub h3{font-size:1.5rem;margin-bottom:6px}
+.lightfacts{border-top:1px solid var(--rule);margin-top:36px}.lightfacts dt{color:var(--soft)}.lightfacts dd{color:var(--ink);font:600 1.05rem/1.35 "Source Serif 4",Georgia,serif}
+.ticks b{font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:24px}
+.grid3>div{border-top:1px solid var(--rule);padding-top:14px}
+.grid3 h4{font:600 16px Inter,sans-serif;margin:0 0 6px}
+.grid3 p{font-size:15px;color:var(--soft)}
+@media(max-width:860px){.entry,.split{grid-template-columns:minmax(0,1fr)}.grid3{grid-template-columns:minmax(0,1fr)}.lightfacts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="nuclear" class="tint"><div class="in">
+  <div class="kicker">Nuclear</div>
+  <h2>Three years of safety critical engineering on the UK nuclear fleet</h2>
+  <p class="lede">Since October 2023 I have worked inside EDF Energy through Amentum UK, first on the operating Advanced Gas cooled Reactor fleet and now on the EPR new build at Hinkley Point C and Sizewell C. The UK runs nine generating reactors on five sites. Keeping that fleet safe and productive while the next generation is built is the work I do every day.</p>
+
+  <dl class="facts lightfacts">
+    <div><dt>Lifetime extension</dt><dd>Two more years of AGR generation</dd></div>
+    <div><dt>System reliability</dt><dd>6% better, from the team I led at Heysham B</dd></div>
+    <div><dt>Authorised</dt><dd>Author and verifier of safety cases and engineering changes</dd></div>
+    <div><dt>Recognition</dt><dd>EDF Supply Chain Award, then Amentum Outstanding Achievement Award</dd></div>
+  </dl>
+
+  <div class="entries">
+    <div class="entry">
+      <div class="when">EPR new build</div>
+      <div>
+        <h3>Technical Engineering Lead, Nuclear Island</h3>
+        <div class="org">Amentum UK for EDF Energy, Hinkley Point C and Sizewell C</div>
+        <div class="split">
+          <div>
+            <p>At Hinkley Point C, the 3.2 GW station under construction in Somerset, I act as intelligent customer for the mechanical assembly, integration and test of valves and auxiliary components. I review and approve assembly procedures, manage non conformances and make sure the work meets design and interface requirements before it is accepted.</p>
+            <p>For Sizewell C I am the technical lead liaising with suppliers across the supply chain, coordinating justifications and technical clarifications across several engineering teams to resolve assurance comments before they can become hold points.</p>
+            <p>Moving from the operating AGR fleet to EPR new build meant building a new technical foundation quickly, including valve design, manufacture and test and the codes that govern them: ASME III and VIII, EN 12516, EN 558, EN 198x, the Pressure Equipment Directive and RCC-Mx.</p>
+          </div>
+          <figure>
+            <div class="ph" style="aspect-ratio:4/5"><img src="img/hpc-site.jpg" alt="Evandros in a hard hat, safety glasses and high visibility jacket on a walkway at Hinkley Point C" loading="lazy" style="object-position:50% 60%"></div>
+            <figcaption>On site at Hinkley Point C.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Oct 2023 onwards</div>
+      <div>
+        <h3>Mechanical and Reliability Engineer</h3>
+        <div class="org">Amentum UK (formerly Jacobs CMS), Reliability, Maintenance and Optimisation, AGR and PWR fleet</div>
+        <p>I look after the reliability of mechanical plant across the AGR fleet as it moves from generation towards defueling. Through System Lifetime Plans, Life Asset Management Plans and Equipment Reliability Reports, my lifetime extension work has helped add two years of nuclear generation while staying within regulatory requirements.</p>
+        <h4>What the work covers</h4>
+        <ul class="ticks">
+          <li>Reliability engineering and risk assessment across all safe handling categories of an AGR, from the reactor and primary circuit to turbine, auxiliary and fuel handling systems</li>
+          <li>Condition monitoring and predictive maintenance optimisation on AGR and PWR fuel route systems, moving them from fixed interval to condition based maintenance</li>
+          <li>Identifying and mitigating single point vulnerabilities</li>
+          <li>Preventive maintenance optimisation and plant walkdowns</li>
+          <li>Safety cases, engineering changes and action reports, as a qualified author and verifier under EDF's frameworks</li>
+          <li>Workshops with station System Engineers to agree risks, actions and priorities</li>
+        </ul>
+        <h4>Methods I use</h4>
+        <p>FMECA, fault tree analysis, root cause analysis, SWIFT and MTBF analysis following ISO 14224, together with ALARP, HAZOP and RAMS based risk assessment, condition monitoring and vibration analysis.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Heysham B</div>
+      <div>
+        <h3>Leading a reliability team</h3>
+        <div class="org">Heysham B power station</div>
+        <p>I led a small reliability team at Heysham B that worked through the station's systems to find single point vulnerabilities, components whose failure alone could take a system out, and to put mitigations in place. The work improved system reliability by 6%, and the team was recognised with an Amentum Outstanding Achievement Award.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Fleet wide</div>
+      <div>
+        <h3>Lead Technical Author, Fuel Route Improvement Programme</h3>
+        <div class="org">EDF Energy AGR fleet</div>
+        <p>The fuel route is the chain of machines that moves fuel into and out of the reactor, and one of the hardest parts of an AGR to keep available. As Lead Technical Author I researched existing practice across the stations, ran workshops with engineers and planners, and wrote the standard operating procedures and mitigation documentation for the programme. I am also the main point of contact for the Fuel Route Specification documentation.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Hinkley Point B</div>
+      <div>
+        <h3>Nine months on site</h3>
+        <div class="org">Hinkley Point B, Somerset</div>
+        <p>I spent nine months working on site at Hinkley Point B, alongside the station's engineers, which grounded my reliability work in how an operating AGR really runs.</p>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="when">Internal initiative</div>
+      <div>
+        <h3>An AI tool for lifetime planning</h3>
+        <div class="org">Amentum UK</div>
+        <p>Lifetime planning means reviewing years of reports, incidents and action plans for every system. I proposed and led a small initiative to use an AI and large language model tool to prefill that research, learned and improved the tool, wrote instructions for my colleagues, and pitched it with my line manager to our department director, who approved it for the project.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sub">
+    <h3>Training and qualifications</h3>
+    <p class="cap" style="margin-top:0">I plan my development around each role and record it with my mentor through the IMechE Monitored Professional Development Scheme.</p>
+    <div class="grid3" id="nucTraining"></div>
+  </div>
+
+  <div class="sub">
+    <h3>Why nuclear experience matters in space</h3>
+    <p class="cap" style="margin-top:0">I gave a talk on this, "Life in Nuclear", to MSc students at Imperial College London.</p>
+    <div class="grid3" id="nucSpace"></div>
+  </div>
+</div></section>
+
+<style>
+.hub{background:var(--night);color:#fff;padding-block:72px 0}
+.hub .kicker{color:var(--nightsoft)}
+.hub h2{color:#fff;font-size:clamp(2.2rem,4.4vw,3.2rem)}
+.hub .lede{color:#d0d3e2}
+.subnav{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.subnav a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:1px solid #5a5e7a;color:#fff;text-decoration:none;font-size:15px}
+.subnav a:hover{border-color:#fff}
+#analogue{padding-top:48px}
+</style>
+<div class="hub" id="space"><div class="in">
+  <div class="kicker">Space</div>
+  <h2>My work in space</h2>
+  <p class="lede">Alongside nuclear, I have spent the last five years in the space community: on analogue astronaut missions, in research on life support and habitats, and in the organisations that bring my generation into the sector.</p>
+  <nav class="subnav" aria-label="Space sections">
+    <a href="#analogue">Analogue missions</a>
+    <a href="#research">Research and papers</a>
+    <a href="#community">Space community</a>
+    <a href="#outreach">Outreach and business development</a>
+  </nav>
+</div></div>
+<style>
+.mission{background:var(--night);color:#fff}
+.mission .kicker{color:var(--nightsoft)}
+.mission h2{color:#fff}
+.mission .lede{color:#d0d3e2}
+.mission a{color:#b9c0ff}
+.mgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;margin-top:40px}
+.mgrid .ph{aspect-ratio:4/3;background:#171a2b}
+.mgrid .big{display:flex;flex-direction:column}
+.mgrid .big .ph{aspect-ratio:auto;flex:1;min-height:320px}
+.mgrid .side{display:grid;gap:28px}
+.mission figcaption{color:var(--nightsoft)}
+.tl{list-style:none;margin:48px 0 0;padding:0;border-left:1px solid #33375a}
+.tl li{position:relative;padding:0 0 30px 28px}
+.tl li::before{content:"";position:absolute;left:-5px;top:8px;width:9px;height:9px;border-radius:50%;background:#b9c0ff}
+.tl .d{font-size:14px;color:var(--nightsoft)}
+.tl h3{font-size:1.25rem;margin:2px 0 4px;color:#fff}
+.tl .o{font-size:15px;color:#d0d3e2;margin-bottom:6px}
+.tl p{font-size:15.5px;color:#d0d3e2;max-width:46em}
+.feature{margin-top:24px;border-top:1px solid #262a42;padding-top:36px}
+.feature .facts{margin-top:20px}
+.feature.first{border-top:0;margin-top:40px;padding-top:0}
+.feature h2{margin-bottom:8px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;margin-top:32px}
+.cols h3{font-size:1.3rem;color:#fff;margin-bottom:8px}
+.cols p{color:#d0d3e2}
+.cols .o{font-size:14px;color:var(--nightsoft);margin:-4px 0 8px}
+.feature{margin-top:56px}
+.tl{margin-top:24px}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr);gap:28px}.mgrid{grid-template-columns:minmax(0,1fr)}.mgrid .big .ph{min-height:0;height:auto;aspect-ratio:4/3}}
+</style>
+<section class="mission" id="analogue"><div class="in">
+  <div class="kicker">Space · Analogue missions</div>
+  <h2>Living and working as if on the Moon or Mars, here on Earth</h2>
+  <p class="lede">Analogue missions isolate a crew in conditions close to a space station, the Moon or Mars, so we can train people, test procedures and run experiments at a fraction of the cost of spaceflight. They cannot simulate lower gravity or radiation, but they reproduce the habitat, the science, the human factors and the training. I have been on both sides of the airlock: as an analogue astronaut, in mission control, and leading a whole mission.</p>
+
+  <div class="feature first">
+    <div class="kicker">Analog Astronaut Training Center · Krak&oacute;w, Poland · 2022 to 2023</div>
+    <h2>Eight days as an analogue astronaut, then mission control</h2>
+    <div class="mgrid">
+      <figure class="big">
+        <div class="ph"><img src="img/aatc-weightless.jpg" alt="The AATC crew in blue flight suits posing as if floating in weightlessness inside the habitat" loading="lazy" style="object-position:50% 55%"></div>
+        <figcaption>My AATC crew pretending to float inside the habitat, June 2022.</figcaption>
+      </figure>
+      <div class="side">
+        <figure>
+          <div class="ph"><img src="img/aatc-crew.jpg" alt="Six crew members in blue flight suits with mission patches and national flags posing in a habitat"></div>
+          <figcaption>My international crew at AATC. I was the crew's Communications Officer.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="gal">
+      <figure><div class="ph"><img src="img/aatc-rover.jpg" alt="Evandros and Daniel Bister in blue flight suits holding a small robotic rover" loading="lazy" style="object-position:50% 30%"></div><figcaption>With Daniel Bister and the robotic rover we worked on during my AATC mission.</figcaption></figure>
+      <figure><div class="ph"><img src="img/aatc-glovebox.jpg" alt="A sealed glovebox with two glove ports, with a small camera rover parked on top" loading="lazy"></div><figcaption>The glovebox inside the habitat where I ran my main experiment.</figcaption></figure>
+      <figure><div class="ph"><img src="img/aatc-dish.jpg" alt="Evandros in a blue flight suit standing in a field in front of a large white satellite dish" loading="lazy" style="object-position:50% 50%"></div><figcaption>By the ground station dish at AATC, the day I finished analogue astronaut training, 25 June 2022.</figcaption></figure>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>In the habitat</h3>
+        <p>In June 2022 I completed formal analogue astronaut training at AATC, one of the leading analogue training centres in Europe. For eight days our crew lived and worked in isolation with limited resources, carrying out several demanding scientific experiments. As Communications Officer I handled the crew's link with mission control.</p>
+        <p>My own experiment tested a kombucha SCOBY membrane, a material grown by bacteria and yeast, to see how it copes with vacuum and strong UV and what happens to its ductility and hydration. I later presented the work with my fellow researchers at the MELiSSA conference in Toulouse.</p>
+      </div>
+      <div>
+        <h3>In mission control</h3>
+        <p>Straight after my own mission I stayed on as a volunteer Operations Manager, writing and optimising the procedures for the day to day running of the missions that followed. I then worked as Mission Control and Operations Officer, preparing analogue astronaut trainings and monitoring crews as CapCom.</p>
+        <p>Seeing a mission from inside and then from mission control taught me how much of a crew's safety depends on clear procedures and calm communication, which is exactly what I now bring to nuclear work.</p>
+      </div>
+    </div>
+    <dl class="facts">
+      <div><dt>Analogue astronaut</dt><dd>June 2022, Communications Officer</dd></div>
+      <div><dt>Operations Manager</dt><dd>June to December 2022</dd></div>
+      <div><dt>Mission Control and Operations Officer</dt><dd>to 2023</dd></div>
+      <div><dt>Experiment</dt><dd>SCOBY membrane under vacuum and UV</dd></div>
+    </dl>
+  </div>
+
+  <div class="feature">
+    <div class="kicker">Asclepios · EPFL, Switzerland · 2022 to 2024</div>
+    <h2>From Head of Science to leading the mission</h2>
+    <p class="lede">Asclepios is a non profit student association based in Lausanne, recognised by EPFL MAKE, and it runs the only international analogue mission organised by students for students, with around 40 people a year from undergraduate to PhD level. I spent two years at its heart, first running its science and then leading the whole mission.</p>
+    <figure class="wide"><div class="ph"><img src="img/asclepios-iv-team.jpg" alt="The Asclepios IV team in navy uniforms in front of a wall of mission patches" loading="lazy" style="object-position:50% 60%"></div><figcaption>The Asclepios IV team.</figcaption></figure>
+    <div class="gal g4 tall">
+      <figure><div class="ph"><img src="img/asclepios-science-office.jpg" alt="Laptops and a monitor showing the Asclepios III flight plan, behind a lit Scientific Specialist sign" loading="lazy" style="object-position:50% 60%"></div><figcaption>The science office during Asclepios III, with our flight plan on screen.</figcaption></figure>
+      <figure><div class="ph"><img src="img/asclepios-iii-bunker.jpg" alt="Evandros in an Asclepios jacket in front of a bunker entrance in the mountains" loading="lazy" style="object-position:50% 40%"></div><figcaption>In front of the Asclepios III bunker.</figcaption></figure>
+      <figure><div class="ph"><img src="img/zero-g-plane.jpg" alt="Evandros in a flight suit and high visibility vest next to a small propeller aircraft" loading="lazy" style="object-position:50% 60%"></div><figcaption>By the plane I flew in for zero gravity training with Asclepios IV.</figcaption></figure>
+      <figure><div class="ph"><img src="img/suit-nicollier.jpg" alt="Evandros in an orange analogue spacesuit while astronaut Claude Nicollier takes a selfie with him" loading="lazy" style="object-position:50% 30%"></div><figcaption>Trying on an analogue suit while astronaut Claude Nicollier takes a selfie.</figcaption></figure>
+    </div>
+    <div class="cols">
+      <div>
+        <h3>Head of Science, Asclepios III</h3>
+        <div class="o">July 2022 to August 2023</div>
+        <p>I led the scientific workstream from experiment design to delivery, and was the point of contact for principal investigators across the space sector, including AstroPharmacy with the University of Nottingham and NASA, and TALOS with QinetiQ. I was also Engineering Advisor to the BEARS student project at the Technical University of Munich. We presented the mission in a peer reviewed paper at EUCASS 2023.</p>
+      </div>
+      <div>
+        <h3>Project Leader, Asclepios IV</h3>
+        <div class="o">August 2023 to August 2024</div>
+        <p>As one of three Project Leaders I led an international team of 42 students from 22 nationalities through the full mission cycle: technical reviews, payload integration, coordination between industry and academia, sponsor communication and the General Assembly with the EPFL eSpace team. I also headed the Design Team that designed the analogue lunar base. All of this ran alongside my full time job in nuclear.</p>
+      </div>
+    </div>
+    <p style="margin-top:28px;max-width:46em;color:#d0d3e2">Asclepios IV took place in the Sasso San Gottardo fortress at 2,106 m, in tunnels 300 m under the mountain where the temperature sits at 6 to 7 &deg;C. Six of the nine Selene crew lived isolated in the base for two weeks and carried out EVAs while eight experiments ran.</p>
+    <dl class="facts">
+      <div><dt>My roles</dt><dd>Head of Science, then Project Leader and Head of Design</dd></div>
+      <div><dt>Team</dt><dd>42 students, 22 nationalities</dd></div>
+      <div><dt>Asclepios IV</dt><dd>Selene crew of nine, eight experiments</dd></div>
+      <div><dt>Status</dt><dd>Completed, summer 2024</dd></div>
+    </dl>
+    <p style="margin-top:8px"><a href="https://asclepios.ch/missions-asclepios-iv/">Read the Asclepios IV mission page</a></p>
+  </div>
+
+  <div class="feature">
+    <div class="kicker">Further training and what came next</div>
+    <ol class="tl" id="timeline"></ol>
+  </div>
+</div></section>
+
+<style>
+.refs{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.refs li{padding-block:22px;border-top:1px solid var(--rule)}
+.refs h3{font-size:1.15rem}
+.refs .venue{color:var(--soft);font-size:15px;margin:4px 0 8px}
+.refs p{font-size:15.5px}
+.refs .links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px;margin-top:6px}
+.code{margin-top:44px;border:1px solid var(--rule);padding:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.code h3{font-size:1.3rem;margin-bottom:8px}
+.code ul{margin:8px 0 14px;padding-left:1.1em;font-size:15.5px}
+@media(max-width:860px){.refs,.code{grid-template-columns:minmax(0,1fr)}.code{padding:20px}}
+</style>
+<section id="research"><div class="in">
+  <div class="kicker">Space · Research</div>
+  <h2>Papers, presentations and the software behind them</h2>
+  <ul class="refs" id="refs"></ul>
+  <div class="code">
+    <div>
+      <h3>ARHS, a Martian habitat simulator I wrote in C++</h3>
+      <p>ARHS, from a Greek spelling of Ares, is an object oriented C++ tool that performs thermo economic analysis of habitats at Arcadia Planitia on Mars. It models three areas, life support, power generation and consumption, and human factors, through classes for flows, systems and controllers. Give it a mission (crew size and duration) and it ranks the habitats that suit it, or give it a habitat and it ranks the missions it can support.</p>
+      <p><a href="https://github.com/ETastronaut/ARHS">ARHS on GitHub</a></p>
+    </div>
+    <div>
+      <h3 style="font-size:1.05rem">What it tells you</h3>
+      <ul>
+        <li>Power consumption and a proposed power generation system</li>
+        <li>Food, water, oxygen and nitrogen requirements</li>
+        <li>Cost of investment</li>
+      </ul>
+      <p class="cap">Validated against data from existing analogue missions, and the engine behind my EUCASS 2023 and IAC 2024 thermo economic papers.</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 28px;margin-top:40px}
+.card .ph{aspect-ratio:4/3}
+.card h3{font-size:1.2rem;margin-top:16px}
+.card .org{font-size:14.5px;color:var(--soft);margin:4px 0 8px}
+.card p{font-size:15.5px}
+.card .go{font-size:15px;font-weight:500;margin-top:8px;display:inline-block}
+.card figcaption{margin:0;color:inherit}
+.card.text{border-top:2px solid var(--ink);padding-top:14px}
+.card.text h3,.news .card.text .date{margin-top:0}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="community" class="tint"><div class="in">
+  <div class="kicker">Space · Community</div>
+  <h2>The organisations that make space happen for my generation</h2>
+  <div class="cards" id="commCards"></div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;margin-top:40px}
+.two h3{font-size:1.35rem;margin-bottom:6px}
+.list{list-style:none;margin:16px 0 0;padding:0}
+.list li{padding-block:14px;border-top:1px solid var(--rule)}
+.list b{display:block;font-weight:600}
+.list span{color:var(--soft);font-size:15px}
+.wide{margin-top:40px}
+.wide .ph{aspect-ratio:16/9}
+.colpic{margin-bottom:28px}
+.colpic .ph{aspect-ratio:4/3}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr);gap:44px}}
+</style>
+<section id="outreach"><div class="in">
+  <div class="kicker">Space · Outreach, STEM education, communication and business development</div>
+  <h2>Bringing people into space, and space into business</h2>
+  <figure class="wide">
+    <div class="ph"><img src="img/sgcyprus-panel.jpg" alt="Three panellists seated in front of a screen showing the SGAC website, beside an SG[Cyprus] 2025 banner" style="object-position:50% 72%"></div>
+    <figcaption>On a panel at SG[Cyprus] 2025 in Nicosia, 2 November 2025, with Andreas Andreou of the Eratosthenes Centre of Excellence and Prof. Erick Lansard.</figcaption>
+  </figure>
+  <div class="two">
+    <div>
+      <figure class="colpic"><div class="ph"><img src="img/isset-2025.jpg" alt="Evandros shaking hands with NASA astronaut Ricky Arnold in front of an ISSET Mission Discovery backdrop" loading="lazy" style="object-position:50% 30%"></div><figcaption>Back at ISSET Mission Discovery in 2025 as an alumnus, meeting NASA astronaut Ricky Arnold.</figcaption></figure>
+      <h3>Talking about space</h3>
+      <p class="cap" style="margin-top:0">Podcasts, panels, talks and classrooms, in Greek and in English.</p>
+      <ul class="list" id="talks"></ul>
+    </div>
+    <div>
+      <figure class="colpic"><div class="ph"><img src="img/spacecomm-robot.jpg" alt="Two men laughing beside a robotic arm demonstrator on the Amentum stand at an exhibition" loading="lazy" style="object-position:50% 40%"></div><figcaption>With an Amentum robotic arm on our stand at Space-Comm Expo London 2025.</figcaption></figure>
+      <h3>Building the business case</h3>
+      <p class="cap" style="margin-top:0">Co Chair of Amentum UK's Space Technical Network since January 2024.</p>
+      <ul class="list" id="bizdev"></ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.eng .entry{border-color:var(--rule)}
+</style>
+<section id="engineering" class="eng"><div class="in">
+  <div class="kicker">Engineering experience before nuclear</div>
+  <h2>Where I started</h2>
+  <div class="entries">
+    <div class="entry">
+      <div class="when">2021</div>
+      <div>
+        <h3>Maintenance and Optimisation Intern</h3>
+        <div class="org">KEAN Soft Drinks, Limassol, Cyprus, June to August 2021</div>
+        <p>I worked on the preventive and corrective maintenance of the factory's bottling, filling and packaging lines and helped troubleshoot mechanical faults. Applying 5S and Lean methods I cut line changeover times by 7%, and a Six Sigma study of defects found the root causes behind material waste and cut it by 3%. It was my first experience of keeping production machinery running and of proving an improvement with data.</p>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+
+<section id="other" class="eng" style="border-top:1px solid var(--rule)"><div class="in">
+  <div class="kicker">Other experience</div>
+  <h2>Outside engineering</h2>
+  <div class="entries">
+    <div class="entry">
+      <div class="when">September 2021</div>
+      <div>
+        <h3>Spring Intern, Audit</h3>
+        <div class="org">Deloitte</div>
+        <p>I learned audit techniques and tools and worked across several projects in parallel. It gave me an early view of how a business is examined from the numbers side.</p>
+      </div>
+    </div>
+    <div class="entry">
+      <div class="when">Jul 2018 to Sep 2019</div>
+      <div>
+        <h3>Corporal of Supplies and Transportation</h3>
+        <div class="org">Cyprus National Guard, Limassol, compulsory military service</div>
+        <div class="split">
+          <div>
+            <p>I served my compulsory military service in the Cyprus National Guard as Corporal of Supplies and Transportation. I graduated <b>first in my brigade as a Fighter</b>, <b>fourth in the Corporal rankings</b> and <b>fifth in Extreme Condition Driving</b>.</p>
+            <p>It is where I first learned leadership, discipline, coordination and teamwork under high pressure and in extreme conditions, and where I learned to plan supplies where nothing can be allowed to run out, which is exactly the mindset of a mission.</p>
+          </div>
+          <figure>
+            <div class="ph" style="aspect-ratio:4/5"><img src="img/national-guard.jpg" alt="Evandros in Cyprus National Guard uniform and beret" loading="lazy" style="object-position:50% 40%"></div>
+            <figcaption>During my National Guard service.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="sub">
+    <h3>Away from work</h3>
+    <p class="cap" style="margin-top:0">Diving, hiking and anything that gets me outdoors.</p>
+    <div class="gal tall">
+      <figure><div class="ph"><img src="img/scuba.jpg" alt="Evandros scuba diving over a seagrass meadow" loading="lazy" style="object-position:40% 50%"></div><figcaption>Scuba diving. I am a NAUI Advanced Open Water and Rescue Diver.</figcaption></figure>
+      <figure><div class="ph"><img src="img/go-below.jpg" alt="Evandros taking a selfie in a caving helmet with a group walking behind him on a wet mountain path" loading="lazy" style="object-position:50% 50%"></div><figcaption>On the Go Below underground hike.</figcaption></figure>
+      <figure><div class="ph"><img src="img/asclepios-snow.jpg" alt="Evandros on snowshoes with poles on a snowy mountain trail" loading="lazy" style="object-position:50% 60%"></div><figcaption>In the snow on an Asclepios trip.</figcaption></figure>
+    </div>
+  </div>
+</div></section>
+
+
+
+<style>
+.mem{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;margin-top:36px}
+.mem div{padding-block:18px;border-top:1px solid var(--rule)}
+.mem h3{font-size:1.15rem}
+.mem .r{color:var(--soft);font-size:15px;margin-top:4px}
+.awardpic{max-width:720px;margin-top:32px}.awardpic .ph{aspect-ratio:3/2}
+@media(max-width:760px){.mem{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="memberships"><div class="in">
+  <div class="kicker">Memberships and volunteering</div>
+  <h2>Where I give my time</h2>
+  <div class="mem" id="mem"></div>
+</div></section>
+
+<section id="awards" class="tint"><div class="in">
+  <div class="kicker">Awards and recognition</div>
+  <h2>Recognition along the way</h2>
+  <figure class="awardpic"><div class="ph"><img src="img/fll-2016.jpg" alt="Five teenagers in team shirts and medals with two yellow Lego trophies" loading="lazy" style="object-position:50% 50%"></div><figcaption>My team and me at the First Lego League robotics and innovation competition, 2016.</figcaption></figure>
+  <div class="mem" id="awardList"></div>
+</div></section>
+
+<style>
+.media{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:36px}
+.media a.m,.media div.m{display:block;border:1px solid var(--rule);padding:20px 22px;text-decoration:none;color:inherit}
+.media a.m:hover{border-color:var(--blue)}
+.media .t{font-size:14px;color:var(--soft)}
+.media h3{font-size:1.15rem;margin:4px 0 6px}
+.media p{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.media{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="media"><div class="in">
+  <div class="kicker">Media</div>
+  <h2>Interviews, talks and appearances</h2>
+  <div class="media" id="mediaList"></div>
+</div></section>
+
+<style>
+.news .card .ph{aspect-ratio:1/1}
+.news .date{font-size:14px;color:var(--soft);margin-top:14px}
+.news .card h3{margin-top:4px}
+.news img[src*="eu-space-days"]{object-position:85% 50%}
+.news img[src*="ukseds-2026"]{object-position:62% 50%}
+.card img[src*="ukseds-2026"]{object-position:62% 50%}
+</style>
+<section id="news" class="news"><div class="in">
+  <div class="kicker">News</div>
+  <h2>Recently</h2>
+  <div class="cards" id="newsCards"></div>
+  <p class="cap" style="margin-top:32px">More on <a href="https://www.instagram.com/its_et_astronaut/">@its_et_astronaut</a></p>
+</div></section>
+
+<style>
+.kv{display:grid;grid-template-columns:200px minmax(0,1fr);gap:16px 40px;margin:32px 0 0;max-width:62em}
+.kv dt{color:var(--soft)}.kv dd{margin:0}
+@media(max-width:760px){.kv{grid-template-columns:minmax(0,1fr);gap:4px}.kv dd{margin-bottom:14px}}
+</style>
+<section id="education" style="border-top:1px solid var(--rule)"><div class="in">
+  <div class="kicker">Education and skills</div>
+  <h2>Where I trained and what I work with</h2>
+  <figure class="wide"><div class="ph"><img src="img/imperial-graduation.jpg" alt="A group of graduates in gowns at the Royal Albert Hall during the Imperial College London ceremony" loading="lazy" style="object-position:50% 70%"></div><figcaption>With my class at the Imperial College London graduation, at the Royal Albert Hall.</figcaption></figure>
+  <dl class="kv">
+    <dt>MSc, 2022 to 2023</dt><dd>Advanced Mechanical Engineering, Imperial College London. Modules included Introduction to Nuclear Reactors, Nuclear Reactor Physics and Energy Systems. Thesis on the thermo economics of Martian habitats; Postgraduate Travel Award to present it at EUCASS 2023.</dd>
+    <dt>BEng, 2019 to 2022</dt><dd>Mechanical Engineering, First Class Honours with an overall mark of 80%, University of Nottingham. Head of Department Award for third place in my cohort, and the highest mark for my final year dissertation. Peer Mentor and Peer Mentor Leader.</dd>
+    <dt>School, 2015 to 2018</dt><dd>Laniteio Lyceum, Limassol (Apolytirio 18.55/20), with A Levels in Mathematics, Further Mathematics and Physics.</dd>
+    <dt>Chartership</dt><dd>Working towards Chartered Engineer through the IMechE Monitored Professional Development Scheme.</dd>
+    <dt>Methods</dt><dd>FMECA, FTA, RCA, SWIFT, MTBF, ISO 14224, RAMS, ALARP, HAZOP, condition based maintenance, safety cases, AIT and non conformance management, engineering change.</dd>
+    <dt>Software</dt><dd>SolidWorks (GA and detail drawings, BOMs, DfA, DfM), EPRI, POMS, Boxarr (digital twin), Goldfire, Power BI, LabVIEW and AMS machinery data, AutoCAD, Python (pandas), C++ (OOP), YAMCS, MS Office. ABAQUS, ANSYS and MATLAB at academic level.</dd>
+    <dt>Certificates</dt><dd>Vibration Analysis CAT I (RMS), Valves training course (BVAA), IMechE STEM Ambassador, Astronaut Readiness (IPLabs), Nanosatellite Attitude Dynamics (University of Samara), AI Fluency (Anthropic), Galileo: Building with GNSS Data (EUSPA), First Aider (St John Ambulance), Positive Work Environment (PMI), Idea Workshop (TED-Ed), Advanced Open Water and Rescue Diver (NAUI).</dd>
+  </dl>
+</div></section>
+
+<style>
+.contact{background:var(--night);color:#fff}
+.contact .kicker{color:var(--nightsoft)}
+.contact h2{color:#fff}
+.contact .lede{color:#d0d3e2}
+.mail{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0}
+.mail code{font:500 1.1rem Inter,sans-serif;padding:11px 16px;border:1px solid #3a3e5a;user-select:all;overflow-wrap:anywhere}
+.mail button{font:500 15.5px Inter,sans-serif;min-height:46px;padding:0 20px;border:0;background:#fff;color:var(--night);cursor:pointer}
+.ext{display:flex;flex-wrap:wrap;gap:8px 28px}
+.ext a{color:#b9c0ff}
+footer{background:var(--night);color:var(--nightsoft);font-size:14px;border-top:1px solid #22243a}
+footer .in{padding-block:24px 40px;display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+</style>
+<section class="contact" id="contact"><div class="in">
+  <div class="kicker">Contact</div>
+  <h2>Let's talk</h2>
+  <p class="lede">I am looking for roles in continental Europe in reliability and systems engineering, assembly integration and test, life support for space exploration or space sustainability. If you think my background fits your team, I would be glad to hear from you.</p>
+  <div class="mail">
+    <code id="addr">th.evandros@gmail.com</code>
+    <button id="copy" type="button">Copy address</button>
+  </div>
+  <div class="ext">
+    <a href="Evandros_Theodosiou_CV.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a>
+    <a href="http://www.linkedin.com/in/evandros-theodosiou-3b6bb81a4/">LinkedIn</a>
+    <a href="https://www.instagram.com/its_et_astronaut/">Instagram</a>
+    <a href="https://github.com/ETastronaut">GitHub</a>
+  </div>
+</div></section>
+<footer><div class="in"><span>Evandros Theodosiou</span><span>Mechanical and Reliability Engineer</span></div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const pic=(src,alt)=>src?`<div class="ph"><img src="img/${src}.jpg" alt="${alt}" loading="lazy"></div>`:'';
+const photosFirst=a=>a.filter(x=>x[0]).concat(a.filter(x=>!x[0]));
+
+$('areas').innerHTML=[
+ ['Nuclear engineering','Reliability, safety cases and AIT oversight on EDF Energy\u2019s AGR fleet and at Hinkley Point C.','#nuclear','Nuclear work'],
+ ['Space engineering','Analogue missions, life support and habitat modelling, five papers and my own simulation software.','#space','Space work'],
+ ['Outreach and STEM','An IMechE STEM Ambassador: classroom programmes, a podcast for teenagers and talks in schools.','#outreach','Outreach'],
+ ['Communication','Talks at IAC, EUCASS, UKSEDS and EU Space Days, moderating panels and hosting in Greek and English.','#media','Media'],
+ ['Business development','Making the case for nuclear safety expertise in the space industry, ESA proposals and trade shows.','#outreach','Business']
+].map(([h,p,href,l])=>`<div class="area"><h3>${h}</h3><p>${p}</p><a href="${href}">${l}</a></div>`).join('');
+
+$('names').innerHTML=['EDF Energy','Amentum','Asclepios','EPFL','AATC','Space Health Research','World\u2019s Biggest Analog','IMechE','British Interplanetary Society','SGAC','Greek New Space Society','ESERO Greece','UKSEDS','MELiSSA','Imperial College London','University of Nottingham'].map(n=>`<span>${n}</span>`).join('');
+
+const three=a=>a.map(([h,p])=>`<div><h4>${h}</h4><p>${p}</p></div>`).join('');
+$('nucTraining').innerHTML=three([
+ ['Safety case author and verifier','Qualified to author and verify safety cases, engineering changes and action reports under EDF\u2019s frameworks.'],
+ ['Vibration Analysis Category I','Certified through Reliability Maintenance Solutions, the basis of my condition monitoring work.'],
+ ['Valves training','British Valve and Actuator Association valves course, covering how valves are designed, manufactured, assembled and tested.'],
+ ['Nuclear codes and standards','ASME III and VIII, RCC-Mx, EN 12516, EN 558, EN 198x and the Pressure Equipment Directive.'],
+ ['AGR design and reactor physics','Role specific AGR design training at EDF, and Nuclear Reactors, Reactor Physics and Energy Systems modules at Imperial.'],
+ ['First Aider','St John Ambulance certified, and named Amentum Employee of the Month for giving first aid to a colleague.']
+]);
+$('nucSpace').innerHTML=three([
+ ['Reactor design and thermal management','Thermal management, cooling and fuel safety carry straight over to space power systems and radioisotope generators.'],
+ ['Radiation and materials','How radiation interacts with materials and shielding is central to keeping crews and hardware safe.'],
+ ['Condition monitoring','Knowing where to place sensors and how to read them is how you keep a habitat running with no one to call.'],
+ ['Energy and life support','Producing and distributing energy and heat is the backbone of any sustainable life support system.'],
+ ['Safety culture and regulation','Nuclear has the most mature safety culture in engineering, and the space industry is starting to need it, as in my lunar nuclear stewardship paper.'],
+ ['Reliability in harsh conditions','Ageing plant, limited access and no room for error are the conditions on a Moon base too.']
+]);
+
+$('timeline').innerHTML=[
+ ['2024','Analogue astronaut training, MEILI II','Space Health Research, Scotland','I completed the full astronaut training for MEILI II, a UK mission studying astronaut health in remote environments. The mission was later postponed to dates I could not commit to, but the training tested my limits and built lasting friendships with the crew.'],
+ ['2024 to 2025','Selected analogue astronaut, World\u2019s Biggest Analog','WBA, with Habitat Marte','After the Stellar Training for Astronaut Readiness with Interstellar Performance Labs, I was selected for the Habitat Marte crew of the World\u2019s Biggest Analog, a mission linking 16 analogue habitats on four continents in October 2025. I chose to serve as a reserve and put my energy into education instead.'],
+ ['2025 to now','Operations and Logistics Officer','Analog Crew Education (ACE) Project','ACE was started by WBA selectees to bring the lessons of analogue missions into classrooms around the world, connecting students and teachers with real missions through hands on experiments. I plan and coordinate its operations and outreach.']
+].map(([d,h,o,p])=>`<li><div class="d">${d}</div><h3>${h}</h3><div class="o">${o}</div>${p?`<p>${p}</p>`:''}</li>`).join('');
+
+$('refs').innerHTML=[
+ ['Thermo Economic Analysis of Martian Habitats','IAC 2024, Milan. 27th IAA Symposium on Human Exploration of the Solar System','Energy and cost trade offs across Martian habitat designs, modelled with ARHS.',[['https://doi.org/10.52202/078359-0043','DOI'],['https://www.researchgate.net/publication/387939690_Thermo_Economic_Analysis_of_Martian_Habitat_by_ARHS_IAC24_Presentation','Presentation on ResearchGate']]],
+ ['Plant Based Water Filtering: Towards Regenerative Water Processing Systems','IAC 2024, Milan. IAF/IAA Space Life Sciences Symposium','Using plants to treat water in a closed habitat.',[['https://doi.org/10.52202/078355-0063','DOI']]],
+ ['Thermo Economic Analysis of Martian Habitats','EUCASS 2023, Lausanne','My MSc research at Imperial College London, presented with the Imperial Postgraduate Travel Award.',[['https://doi.org/10.13009/EUCASS2023-601','DOI'],['https://doi.org/10.13140/RG.2.2.14303.37285','ResearchGate']]],
+ ['Asclepios Mission III','EUCASS 2023, Lausanne','How our student team designed and ran an international analogue astronaut mission.',[['https://doi.org/10.13009/EUCASS2023-883','DOI']]],
+ ['Lunar Nuclear Stewardship','14th IAASS Conference, Antibes, October 2026','Co-written with a legal professional, this paper proposes a Chief On-Site Nuclear Authority for future lunar nuclear installations. I wrote the nuclear engineering content: how terrestrial safety principles change with communication delays and isolation, the baseline training astronauts need for nuclear and radiation safety and emergency response, and why one person on site needs the authority to bring an installation to a safe state.',[['https://www.iaass.org/?p=17401','Conference page']]]
+].map(([t,v,p,l])=>`<li><h3>${t}</h3><div class="venue">${v}</div><p>${p}</p>${l.length?`<div class="links">${l.map(([u,n])=>`<a href="${u}">${n}</a>`).join('')}</div>`:''}</li>`).join('')+
+`<li><h3>Other presentations</h3><div class="venue">2022 to 2025</div><p>MELiSSA Conference, Toulouse 2022, on our kombucha SCOBY space biology experiments, and 2025, presenting my habitat research and coordinating the young generation community. Isolation and Confinement Studies for Human Space Exploration, Italy 2025. <a href="https://ukseds.org/ignition/?p=17680">UKSEDS NSSC 2024</a> in Bristol. A research poster at the British Interplanetary Society.</p></li>`;
+
+$('commCards').innerHTML=[
+ ['esgw-2022','Delegates and organisers at the ESGW 2022 gala dinner, in a stone hall','Space Generation Advisory Council','Event Manager since 2022, now National Point of Contact Cyprus','I represent the younger generation of Cyprus\u2019s space sector nationally and in Europe. I organised the first SG[Cyprus] event, attended UN COPUOS 2026 and was Delegates Lead for the European Space Generation Workshop 2026. Above: ESGW 2022 in Cyprus, which I supported.','',''],
+ ['grnss-panel','Poster for the GrNSS and Asclepios panel on the future of human space exploration, Athens, 9 November 2024','Greek New Space Society','Production Lead since March 2023','The Greek chapter of the National Space Society. I lead our space education podcast with ESERO Greece, and organised the first Space Panel in Athens in 2024, hosting the first Greek astronaut and several experts from the field.','https://gr.nss.org/','gr.nss.org'],
+ ['ukseds-2026-panel','Four panellists on stage at King\u2019s College London, with Evandros speaking on the right','UKSEDS','Presenter in Bristol 2024, panel moderator and Living in Space Coordinator in London 2026','I presented at <a href="https://ukseds.org/ignition/?p=17680">NSSC 2024</a> at the University of Bristol. At <a href="https://ukseds.org/ignition/?p=21656">NSSC 2026</a> at King\u2019s College London I coordinated the Living in Space strand and moderated a panel on the human realities of life in space.','https://ukseds.org/ignition/?p=21656','NSSC 2026'],
+ ['','Photo to add: BIS Next Generation day','British Interplanetary Society','Next Generation organiser, 2023 to 2025','I helped organise the Next Generation days at the Reinventing Space conference in Liverpool in 2023 and London in 2024, and presented a poster on my habitat research.','',''],
+ ['','Photo to add: a CHASM event','CHASM, Mars Society UK','Member and organiser since 2023','The Community of Human Analogue Space Missions brings analogue crews together to share what they learn. I helped organise its 2023 event, presented, and contributed to its wiki.','https://marssocietyuk.org/chasm/','marssocietyuk.org/chasm'],
+ ['','Photo to add: MELiSSA conference','MELiSSA conferences','Toulouse 2022 and 2025','ESA\u2019s closed loop life support programme is the closest research community to my own work on regenerative resource management.','','']
+].map(([s,a,h,o,p,u,ul])=>`<figure class="card${s?'':' text'}">${pic(s,a)}<figcaption><h3>${h}</h3><div class="org">${o}</div><p>${p}</p>${u?`<a class="go" href="${u}">${ul}</a>`:''}</figcaption></figure>`).join('');
+
+const li=a=>a.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
+$('talks').innerHTML=li([
+ ['IMechE STEM Ambassador','Accredited through IMechE to volunteer in schools and inspire young people into engineering'],
+ ['Rantevou sto Diastima, producer and host','Greek podcast with ESERO Greece for listeners aged 10 to 18, interviewing leading Greek space experts, plus talks in schools on space careers, analogue missions and nuclear energy'],
+ ['\u201cLife in Nuclear\u201d, Imperial College London','A careers talk to MSc students on the UK nuclear industry and how it connects to space'],
+ ['Moderator, \u201cThe Human Realities of Life in Space\u201d','<a href="https://ukseds.org/ignition/?p=21656">UKSEDS NSSC 2026</a>, London'],
+ ['Speaker, EU Space Days Cyprus 2026','A talk on inspiration, given with a colleague, thanking the generations who opened the door to space for us'],
+ ['World Space Week 2023, Cyprus','At the official opening event at the Kition Planetarium and Observatory'],
+ ['Organiser, first Space Panel in Athens','9 November 2024, hosting the first Greek astronaut and experts from the field'],
+ ['Delegates Lead, European Space Generation Workshop 2026','Coordinating the delegate experience for one of SGAC\u2019s flagship European events']
+]);
+$('bizdev').innerHTML=li([
+ ['Business development plan','How Amentum UK\u2019s nuclear engineering, regulatory and safety critical experience can be packaged as a service for the space industry, with target clients and routes to market'],
+ ['Mapping capabilities for space','Assessing which non space capabilities, such as robotics for highly contaminated environments, could be adapted for remote operations in space'],
+ ['Two ESA STAR proposals','Co led, contributing technical writing, scope definition and coordination, and leading the writing on one'],
+ ['Space-Comm Expo London','Representing Amentum to space clients, alongside the business development team']
+]);
+
+$('mem').innerHTML=[
+ ['Institution of Mechanical Engineers (IMechE)','Associate member, accredited STEM Ambassador, working towards Chartered Engineer through MPDS'],
+ ['Space Generation Advisory Council','National Point of Contact Cyprus since 2025, Event Manager since 2022'],
+ ['Greek New Space Society','Production Lead and podcast host since 2023'],
+ ['British Interplanetary Society (BIS)','Next Generation organiser, 2023 to 2025'],
+ ['CHASM, Mars Society UK','Member, event organiser and wiki contributor since 2023'],
+ ['UKSEDS','Presenter at NSSC 2024, panel moderator and Living in Space Coordinator at NSSC 2026'],
+ ['Analog Crew Education Project','Operations and Logistics Officer since 2025'],
+ ['Asclepios','Head of Science, then Project Leader, 2022 to 2024'],
+ ['Engineers Without Borders UK','Member'],
+ ['Cyprus Organisation of Cancer Patients','Member'],
+ ['University of Nottingham','Peer Mentor and Peer Mentor Leader, 2020 to 2022']
+].map(([h,r])=>`<div><h3>${h}</h3><div class="r">${r}</div></div>`).join('');
+
+$('awardList').innerHTML=[
+ ['EDF Supply Chain Award','Recognition from EDF Energy for my work on its fleet'],
+ ['Amentum Outstanding Achievement Award','Awarded by Amentum after the EDF Supply Chain Award, including the work of the reliability team I led at Heysham B'],
+ ['Amentum Employee of the Month','For giving first aid to a colleague'],
+ ['Imperial College Postgraduate Travel Award','To represent Imperial at EUCASS 2023'],
+ ['Head of Department Award, University of Nottingham','Third place in my cohort, and the highest mark for my final year dissertation'],
+ ['Cyprus National Guard','First in my brigade as a Fighter, fourth Corporal, fifth in Extreme Condition Driving'],
+ ['Junior Achievement Phoenix Award','Limassol, 2015 to 2017'],
+ ['First Lego League national award winner','Cyprus, 2016'],
+ ['Mission Discovery, King\u2019s College London','Selected as a delegate in 2017, my first step into the space community']
+].map(([h,r])=>`<div><h3>${h}</h3><div class="r">${r}</div></div>`).join('');
+
+$('mediaList').innerHTML=[
+ ['Video interview \u00b7 Imperial College London','MSc Advanced Mechanical Engineering','Imperial\u2019s course video, where I talk about the MSc and my Martian habitat research.','https://youtu.be/_o866C2Mld8'],
+ ['Video \u00b7 IMechE','STEM Ambassador Training Feedback','From my STEM Ambassador training with the Institution of Mechanical Engineers.','https://youtu.be/5BKCs8nKF6s'],
+ ['Video \u00b7 Like An Astro','I Spent A Day With An Analogue Astronaut','A day with me, filmed for the Like An Astro channel.','https://youtu.be/IcrZc9yc4Kg'],
+ ['Video \u00b7 Kition Planetarium and Observatory','World Space Week 2023 Cyprus, official opening event','4 October 2023.','https://youtu.be/-P4l2An6JUQ'],
+ ['Press \u00b7 Vestnik Kipra, July 2022','Two Cypriots completed training for space flights','Coverage of my analogue astronaut training in Poland, in Russian.','https://vkcyprus.com/society/17240-dvoe-kipriotov-proshli-podgotovku-dlya-poletov-v-kosmos/'],
+ ['Live talk \u00b7 Tunisian Space Association, June 2022','Analogue missions and my time at AATC','A live online call with the association\u2019s community about my analogue mission.','https://www.facebook.com/tunsatn'],
+ ['Podcast','Rantevou sto Diastima','The Greek space podcast I produce and host with the Greek New Space Society and ESERO Greece.',''],
+ ['Instagram','@its_et_astronaut','Missions, conferences and life between nuclear and space.','https://www.instagram.com/its_et_astronaut/']
+].map(([t,h,p,u])=>u?`<a class="m" href="${u}"><div class="t">${t}</div><h3>${h}</h3><p>${p}</p></a>`:`<div class="m"><div class="t">${t}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const ig='https://www.instagram.com/its_et_astronaut/p/';
+$('newsCards').innerHTML=photosFirst([
+ ['','August 2026','Delegates Lead at the 10th ESGW','Part of the organising team for the European Space Generation Workshop: keynotes, a visit to Airbus and delegates from across Europe.','Db3wewDAGMX'],
+ ['eu-space-days','June 2026','Speaking at EU Space Days in Cyprus','A talk about inspiration with Christos Charalambous, and a thank you to the people who opened this industry to my generation.','DZzmThdgDfR'],
+ ['ukseds-2026-panel','March 2026','Moderating a panel at UKSEDS 2026','\u201cThe Human Realities of Life in Space\u201d, with students and professionals from across the UK.','DWBvxyjCANd'],
+ ['grnss-panel','November 2024','First GrNSS panel in Athens','Six speakers on the future of human space exploration, organised with the Greek New Space Society and Asclepios.','DCfTqGONteY'],
+ ['','July 2023','Presenting at EUCASS in Lausanne','Two papers at the European Aerospace Conference: my MSc research and the Asclepios III mission.','Cun7xAeNAlP'],
+ ['','November 2022','MELiSSA conference, Toulouse','Meeting astronauts and life support researchers, with a private visit to the Cit\u00e9 de l\u2019Espace.','Ck3UZBPNrO9']
+]).map(([s,d,h,p,id])=>`<figure class="card${s?'':' text'}">${pic(s,h)}<figcaption><div class="date">${d}</div><h3>${h}</h3><p>${p}</p><a class="go" href="${ig+id}/">View on Instagram</a></figcaption></figure>`).join('');
+
+const b=$('copy'),t=$('addr');
+const sel=()=>{const r=document.createRange();r.selectNodeContents(t);const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, press copy'};
+b.addEventListener('click',()=>{try{navigator.clipboard.writeText(t.textContent).then(()=>{b.textContent='Copied';setTimeout(()=>{b.textContent='Copy address'},1800)},sel)}catch(e){sel()}});
+}
+</script>
+</body>
+</html>
