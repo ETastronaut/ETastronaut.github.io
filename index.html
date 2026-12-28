@@ -70,7 +70,7 @@ figcaption,.cap{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5
     <a href="#contact">Contact</a>
   </nav>
 </div></header>
-<div class="strip"><div class="in">I am looking for roles in continental Europe that bring nuclear and space engineering together. <a href="#contact">Get in touch</a></div></div>
+<div class="strip"><div class="in">Working where nuclear engineering meets space exploration.</div></div>
 
 <style>
 .hero{background:var(--night);color:#fff;padding-block:64px 0}
@@ -126,7 +126,7 @@ figcaption,.cap{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5
 </style>
 <section id="what"><div class="in">
   <div class="kicker">What I do</div>
-  <h2>Five things I bring to a team</h2>
+  <h2>Five things I work on</h2>
   <div class="areas" id="areas"></div>
 </div></section>
 
@@ -149,7 +149,7 @@ figcaption,.cap{font-size:14px;color:var(--soft);margin-top:10px;line-height:1.5
       <figcaption>
         <h3>Rantevou sto Diastima, the podcast</h3>
         <p>A Greek space education podcast I produce and host with the Greek New Space Society and ESERO Greece. For listeners aged 10 to 18, it brings leading Greek space experts to the microphone to talk about careers, missions and Greece's place in space.</p>
-        <div class="links"><a href="https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc">Listen on Spotify</a><a href="https://www.instagram.com/rantevou_sto_diastima/">@rantevou_sto_diastima</a></div>
+        <div class="links"><a href="https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc?si=a0baefcec49942b5">Listen on Spotify</a><a href="https://www.instagram.com/rantevou_sto_diastima/">@rantevou_sto_diastima</a></div>
       </figcaption>
     </figure>
     <figure>
@@ -701,7 +701,7 @@ footer .in{padding-block:24px 40px;display:flex;flex-wrap:wrap;gap:6px 24px;just
 <section class="contact" id="contact"><div class="in">
   <div class="kicker">Contact</div>
   <h2>Let's talk</h2>
-  <p class="lede">I am looking for roles in continental Europe in reliability and systems engineering, assembly integration and test, life support for space exploration or space sustainability. If you think my background fits your team, I would be glad to hear from you.</p>
+  <p class="lede">If you are interested in space, nuclear engineering, analogue missions or getting young people excited about science, I would love to hear from you. Whether it is an idea for a collaboration, a talk, a podcast guest or simply a conversation about life support and reliability, reach out.</p>
   <div class="mail">
     <code id="addr">th.evandros@gmail.com</code>
     <button id="copy" type="button">Copy address</button>
@@ -775,8 +775,8 @@ $('commCards').innerHTML=[
 
 const li=a=>a.map(([b,s])=>`<li><b>${b}</b><span>${s}</span></li>`).join('');
 $('talks').innerHTML=li([
+ ['<a href="https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc?si=a0baefcec49942b5">Rantevou sto Diastima</a>, producer and host','Greek podcast with ESERO Greece for listeners aged 10 to 18, interviewing leading Greek space experts, plus talks in schools on space careers, analogue missions and nuclear energy. <a href="https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc?si=a0baefcec49942b5">Listen on Spotify</a> \u00b7 <a href="https://www.instagram.com/rantevou_sto_diastima/">@rantevou_sto_diastima</a>'],
  ['IMechE STEM Ambassador','Accredited through IMechE to volunteer in schools and inspire young people into engineering'],
- ['Rantevou sto Diastima, producer and host','Greek podcast with ESERO Greece for listeners aged 10 to 18, interviewing leading Greek space experts, plus talks in schools on space careers, analogue missions and nuclear energy'],
  ['\u201cLife in Nuclear\u201d, Imperial College London','A careers talk to MSc students on the UK nuclear industry and how it connects to space'],
  ['Moderator, \u201cThe Human Realities of Life in Space\u201d','<a href="https://ukseds.org/ignition/?p=21656">UKSEDS NSSC 2026</a>, London'],
  ['Speaker, EU Space Days Cyprus 2026','A talk on inspiration, given with a colleague, thanking the generations who opened the door to space for us'],
@@ -824,7 +824,7 @@ $('mediaList').innerHTML=[
  ['Video \u00b7 Kition Planetarium and Observatory','World Space Week 2023 Cyprus, official opening event','4 October 2023.','https://youtu.be/-P4l2An6JUQ'],
  ['Press \u00b7 Vestnik Kipra, July 2022','Two Cypriots completed training for space flights','Coverage of my analogue astronaut training in Poland, in Russian.','https://vkcyprus.com/society/17240-dvoe-kipriotov-proshli-podgotovku-dlya-poletov-v-kosmos/'],
  ['Live talk \u00b7 Tunisian Space Association, June 2022','Analogue missions and my time at AATC','A live online call with the association\u2019s community about my analogue mission.','https://www.facebook.com/tunsatn'],
- ['Podcast','Rantevou sto Diastima','The Greek space podcast I produce and host with the Greek New Space Society and ESERO Greece.',''],
+ ['Podcast \u00b7 Spotify','Rantevou sto Diastima','The Greek space podcast I produce and host with the Greek New Space Society and ESERO Greece.','https://open.spotify.com/show/7EfeY9aOCICLkffitT6VHc?si=a0baefcec49942b5'],
  ['Instagram','@its_et_astronaut','Missions, conferences and life between nuclear and space.','https://www.instagram.com/its_et_astronaut/']
 ].map(([t,h,p,u])=>u?`<a class="m" href="${u}"><div class="t">${t}</div><h3>${h}</h3><p>${p}</p></a>`:`<div class="m"><div class="t">${t}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
 
